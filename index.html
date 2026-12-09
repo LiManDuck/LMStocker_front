@@ -4,7 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>量化策略选股</title>
-<link rel="stylesheet" href="assets/style.css?v=202612091741">
+<link rel="stylesheet" href="assets/style.css?v=202612091743">
+<style>
+  /* 兜底：ID 级优先级，防止旧 CSS 缓存导致弹层常驻 */
+  #modal.modal:not(.open) { display: none !important; }
+</style>
 </head>
 <body>
 <div id="app">
@@ -21,6 +25,6 @@
     <div id="modal-body"></div>
   </div>
 </div>
-<script src="assets/app.js?v=202612091741"></script>
+<script src="assets/app.js?v=202612091743"></script>
 </body>
 </html>
