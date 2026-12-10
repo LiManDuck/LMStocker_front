@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09 17:06:55",
- "universe": "a_share",
+ "generated_at": "2026-12-10 09:06:25",
+ "universe": "main_board",
  "strategies": [
   {
    "name": "momentum_12_1",
    "display": "12-1月动量",
-   "selection_count": 5132,
+   "selection_count": 3158,
    "selection_date": null,
    "has_backtest": true,
    "backtest_stats": {
@@ -17,12 +17,15 @@
     "max_return_pct": 46.59,
     "min_return_pct": -26.95,
     "sharpe": 0.032
-   }
+   },
+   "history_dates": [
+    "2026-12-10"
+   ]
   },
   {
    "name": "momentum_12_1_weekly",
    "display": "12-1周动量",
-   "selection_count": 5202,
+   "selection_count": 3185,
    "selection_date": null,
    "has_backtest": true,
    "backtest_stats": {
@@ -34,12 +37,15 @@
     "max_return_pct": 72.32,
     "min_return_pct": -31.57,
     "sharpe": 0.111
-   }
+   },
+   "history_dates": [
+    "2026-12-10"
+   ]
   },
   {
    "name": "fifty_two_week_high",
    "display": "52周新高",
-   "selection_count": 5138,
+   "selection_count": 3162,
    "selection_date": null,
    "has_backtest": true,
    "backtest_stats": {
@@ -51,7 +57,10 @@
     "max_return_pct": 46.59,
     "min_return_pct": -26.95,
     "sharpe": -0.028
-   }
+   },
+   "history_dates": [
+    "2026-12-10"
+   ]
   },
   {
    "name": "tiger_capture",
@@ -153,12 +162,15 @@
      "min_history_days": 90
     },
     "universe_count": 5206
-   }
+   },
+   "history_dates": [
+    "2026-11-13"
+   ]
   },
   {
    "name": "railroad_strategy",
    "display": "量化火车轨",
-   "selection_count": 56,
+   "selection_count": 47,
    "selection_date": null,
    "has_backtest": true,
    "backtest_stats": {
@@ -170,12 +182,15 @@
     "max_return_pct": null,
     "min_return_pct": null,
     "sharpe": null
-   }
+   },
+   "history_dates": [
+    "2026-12-10"
+   ]
   },
   {
    "name": "market_regime_strategy",
    "display": "大盘阶段分析",
-   "selection_count": 54,
+   "selection_count": 28,
    "selection_date": null,
    "has_backtest": true,
    "backtest_stats": {
@@ -259,7 +274,10 @@
      "min_history_days": 30
     },
     "universe_count": 280
-   }
+   },
+   "history_dates": [
+    "2026-12-10"
+   ]
   },
   {
    "name": "weak_to_strong",
@@ -345,12 +363,15 @@
      "min_history_days": 30
     },
     "universe_count": 5207
-   }
+   },
+   "history_dates": [
+    "2026-12-07"
+   ]
   },
   {
    "name": "offensive_intraday",
    "display": "进攻型分时",
-   "selection_count": 15,
+   "selection_count": 40,
    "selection_date": "2026-12-09",
    "has_backtest": true,
    "backtest_stats": {
@@ -415,7 +436,10 @@
      "recent_days": 1
     },
     "universe_count": 305
-   }
+   },
+   "history_dates": [
+    "2026-12-09"
+   ]
   }
  ]
 }
