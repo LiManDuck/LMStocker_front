@@ -13,7 +13,7 @@ npx wrangler deploy
 
 - 首次运行会提示 `wrangler login`，用浏览器授权你的 Cloudflare 账号；
 - Worker 名称 / assets 目录在根目录 `wrangler.jsonc` 里配置（name + assets.directory）；
-- 部署成功后访问 `https://<name>.<子域>.workers.dev`（如 `lmstocker-front.1771366102.workers.dev`）。
+- 部署成功后访问 `https://<name>.<子域>.workers.dev`（当前实际地址：<https://tocker-front.limanduck.workers.dev>）。
 
 > 说明：之前尝试过 Cloudflare Workers「Git 自动构建」，但多次构建拉取到旧 commit，导致页面不更新。
 > 故当前以「本地 `npx wrangler deploy`」为准；等策略稳定后，再在数据机上重新生成 + 本地部署。

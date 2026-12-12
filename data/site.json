@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10 09:06:25",
+ "generated_at": "2026-12-13 02:00:26",
  "universe": "main_board",
  "strategies": [
   {
    "name": "momentum_12_1",
    "display": "12-1月动量",
-   "selection_count": 3158,
+   "selection_count": 3152,
    "selection_date": null,
    "has_backtest": true,
    "backtest_stats": {
@@ -19,13 +19,15 @@
     "sharpe": 0.032
    },
    "history_dates": [
+    "2026-12-13",
     "2026-12-10"
-   ]
+   ],
+   "history_total": 2
   },
   {
    "name": "momentum_12_1_weekly",
    "display": "12-1周动量",
-   "selection_count": 3185,
+   "selection_count": 3152,
    "selection_date": null,
    "has_backtest": true,
    "backtest_stats": {
@@ -39,13 +41,15 @@
     "sharpe": 0.111
    },
    "history_dates": [
+    "2026-12-13",
     "2026-12-10"
-   ]
+   ],
+   "history_total": 2
   },
   {
    "name": "fifty_two_week_high",
    "display": "52周新高",
-   "selection_count": 3162,
+   "selection_count": 3152,
    "selection_date": null,
    "has_backtest": true,
    "backtest_stats": {
@@ -59,25 +63,27 @@
     "sharpe": -0.028
    },
    "history_dates": [
+    "2026-12-13",
     "2026-12-10"
-   ]
+   ],
+   "history_total": 2
   },
   {
    "name": "tiger_capture",
    "display": "底部双涨停(虎捕)",
    "selection_count": 40,
-   "selection_date": "2026-11-13",
+   "selection_date": "2026-10-13",
    "has_backtest": true,
    "backtest_stats": {
-    "total_signals": 185,
-    "valid": 180,
-    "win_rate": 40.6,
-    "avg_return_pct": 0.65,
-    "median_return_pct": -3.81,
-    "max_return_pct": 91.58,
-    "min_return_pct": -48.29,
-    "avg_holding_days": 35.8,
-    "sharpe": 0.031,
+    "total_signals": 41,
+    "valid": 40,
+    "win_rate": 42.5,
+    "avg_return_pct": 1.01,
+    "median_return_pct": -4.0,
+    "max_return_pct": 32.69,
+    "min_return_pct": -19.32,
+    "avg_holding_days": 10.4,
+    "sharpe": 0.077,
     "horizons": [
      5,
      10,
@@ -89,60 +95,60 @@
     ],
     "per_horizon": {
      "5": {
-      "valid": 180,
-      "win_rate": 0.3444,
-      "avg_return_pct": -2.02,
-      "median_return_pct": -3.54,
-      "gt50_pct": 0.0056,
+      "valid": 40,
+      "win_rate": 0.35,
+      "avg_return_pct": -1.33,
+      "median_return_pct": -2.5,
+      "gt50_pct": 0.0,
       "gt100_pct": 0.0
      },
      "10": {
-      "valid": 180,
+      "valid": 40,
       "win_rate": 0.3,
-      "avg_return_pct": -3.93,
-      "median_return_pct": -5.42,
+      "avg_return_pct": -4.74,
+      "median_return_pct": -3.5,
       "gt50_pct": 0.0,
       "gt100_pct": 0.0
      },
      "20": {
-      "valid": 179,
-      "win_rate": 0.3017,
-      "avg_return_pct": -2.75,
-      "median_return_pct": -7.37,
-      "gt50_pct": 0.0335,
-      "gt100_pct": 0.0056
+      "valid": 40,
+      "win_rate": 0.375,
+      "avg_return_pct": -4.02,
+      "median_return_pct": -7.3,
+      "gt50_pct": 0.0,
+      "gt100_pct": 0.0
      },
      "40": {
-      "valid": 174,
-      "win_rate": 0.3621,
-      "avg_return_pct": -1.2,
-      "median_return_pct": -8.24,
-      "gt50_pct": 0.046,
-      "gt100_pct": 0.0115
+      "valid": 39,
+      "win_rate": 0.4359,
+      "avg_return_pct": -3.42,
+      "median_return_pct": -7.38,
+      "gt50_pct": 0.0256,
+      "gt100_pct": 0.0
      },
      "60": {
-      "valid": 165,
-      "win_rate": 0.3091,
-      "avg_return_pct": -3.55,
-      "median_return_pct": -9.96,
-      "gt50_pct": 0.0424,
-      "gt100_pct": 0.0121
+      "valid": 37,
+      "win_rate": 0.3514,
+      "avg_return_pct": -6.54,
+      "median_return_pct": -6.2,
+      "gt50_pct": 0.0,
+      "gt100_pct": 0.0
      },
      "120": {
-      "valid": 156,
-      "win_rate": 0.391,
-      "avg_return_pct": -0.56,
-      "median_return_pct": -7.12,
-      "gt50_pct": 0.0833,
-      "gt100_pct": 0.0064
+      "valid": 35,
+      "win_rate": 0.3714,
+      "avg_return_pct": -2.41,
+      "median_return_pct": -13.71,
+      "gt50_pct": 0.0571,
+      "gt100_pct": 0.0
      },
      "250": {
-      "valid": 127,
-      "win_rate": 0.3622,
-      "avg_return_pct": 10.3,
-      "median_return_pct": -8.78,
-      "gt50_pct": 0.189,
-      "gt100_pct": 0.0709
+      "valid": 29,
+      "win_rate": 0.3448,
+      "avg_return_pct": -2.3,
+      "median_return_pct": -5.2,
+      "gt50_pct": 0.1379,
+      "gt100_pct": 0.0
      }
     },
     "config": {
@@ -151,26 +157,29 @@
      "limit_up_pct_bj": 29.5,
      "min_interval_days": 10,
      "max_interval_days": 90,
-     "break_tolerance_pct": 5.0,
+     "break_tolerance_pct": 2.0,
      "mid_high_tolerance_pct": 9.9,
      "retest_volume_mult": 1.5,
      "drop_exit_pct": 8.0,
+     "drop_green_exit_pct": 5.0,
      "sideways_lookback": 20,
      "sideways_range_pct": 12.0,
      "exclude_yiziban": true,
      "recent_days": 3,
      "min_history_days": 90
     },
-    "universe_count": 5206
+    "universe_count": 3086
    },
    "history_dates": [
-    "2026-11-13"
-   ]
+    "2026-11-13",
+    "2026-10-13"
+   ],
+   "history_total": 2
   },
   {
    "name": "railroad_strategy",
    "display": "量化火车轨",
-   "selection_count": 47,
+   "selection_count": 48,
    "selection_date": null,
    "has_backtest": true,
    "backtest_stats": {
@@ -184,13 +193,15 @@
     "sharpe": null
    },
    "history_dates": [
+    "2026-12-13",
     "2026-12-10"
-   ]
+   ],
+   "history_total": 2
   },
   {
    "name": "market_regime_strategy",
    "display": "大盘阶段分析",
-   "selection_count": 28,
+   "selection_count": 30,
    "selection_date": null,
    "has_backtest": true,
    "backtest_stats": {
@@ -276,8 +287,10 @@
     "universe_count": 280
    },
    "history_dates": [
+    "2026-12-13",
     "2026-12-10"
-   ]
+   ],
+   "history_total": 2
   },
   {
    "name": "weak_to_strong",
@@ -366,7 +379,8 @@
    },
    "history_dates": [
     "2026-12-07"
-   ]
+   ],
+   "history_total": 1
   },
   {
    "name": "offensive_intraday",
@@ -439,7 +453,19 @@
    },
    "history_dates": [
     "2026-12-09"
-   ]
+   ],
+   "history_total": 1
+  },
+  {
+   "name": "bottom_volume_board",
+   "display": "底部爆量首板(埋伏)",
+   "selection_count": 31,
+   "selection_date": null,
+   "history_dates": [
+    "2026-12-13"
+   ],
+   "history_total": 1,
+   "has_backtest": false
   }
  ]
 }
