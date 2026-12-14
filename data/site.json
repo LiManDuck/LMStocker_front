@@ -1,71 +1,8 @@
 {
- "generated_at": "2026-12-14 19:33:15",
+ "generated_at": "2026-12-15 00:45:00",
  "data_date": "2026-12-14",
  "universe": "main_board",
  "strategies": [
-  {
-   "name": "momentum_12_1",
-   "display": "12-1月动量",
-   "selection_count": 3154,
-   "selection_date": null,
-   "has_backtest": true,
-   "backtest_stats": {
-    "total_signals": 4035,
-    "valid": 3633,
-    "win_rate": 44.3,
-    "avg_return_pct": 0.3,
-    "median_return_pct": -1.22,
-    "max_return_pct": 46.59,
-    "min_return_pct": -26.95,
-    "sharpe": 0.032
-   },
-   "history_dates": [
-    "2026-12-14"
-   ],
-   "history_total": 1
-  },
-  {
-   "name": "momentum_12_1_weekly",
-   "display": "12-1周动量",
-   "selection_count": 3154,
-   "selection_date": null,
-   "has_backtest": true,
-   "backtest_stats": {
-    "total_signals": 15769,
-    "valid": 15519,
-    "win_rate": 49.2,
-    "avg_return_pct": 0.87,
-    "median_return_pct": -0.1,
-    "max_return_pct": 72.32,
-    "min_return_pct": -31.57,
-    "sharpe": 0.111
-   },
-   "history_dates": [
-    "2026-12-14"
-   ],
-   "history_total": 1
-  },
-  {
-   "name": "fifty_two_week_high",
-   "display": "52周新高",
-   "selection_count": 3154,
-   "selection_date": null,
-   "has_backtest": true,
-   "backtest_stats": {
-    "total_signals": 19251,
-    "valid": 17856,
-    "win_rate": 42.4,
-    "avg_return_pct": -0.18,
-    "median_return_pct": -0.82,
-    "max_return_pct": 46.59,
-    "min_return_pct": -26.95,
-    "sharpe": -0.028
-   },
-   "history_dates": [
-    "2026-12-14"
-   ],
-   "history_total": 1
-  },
   {
    "name": "tiger_capture",
    "display": "底部双涨停(虎捕)",
@@ -169,14 +106,23 @@
     "universe_count": 3086
    },
    "history_dates": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-11",
+    "2026-12-10",
+    "2026-12-09",
+    "2026-12-08",
+    "2026-12-07",
+    "2026-12-04",
+    "2026-12-03",
+    "2026-12-02",
+    "2026-12-01"
    ],
-   "history_total": 1
+   "history_total": 10
   },
   {
    "name": "railroad_strategy",
-   "display": "量化火车轨",
-   "selection_count": 46,
+   "display": "较顺向火车轨",
+   "selection_count": 45,
    "selection_date": null,
    "has_backtest": true,
    "backtest_stats": {
@@ -190,15 +136,24 @@
     "sharpe": null
    },
    "history_dates": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-11",
+    "2026-12-10",
+    "2026-12-09",
+    "2026-12-08",
+    "2026-12-07",
+    "2026-12-04",
+    "2026-12-03",
+    "2026-12-02",
+    "2026-12-01"
    ],
-   "history_total": 1
+   "history_total": 10
   },
   {
    "name": "market_regime_strategy",
    "display": "大盘阶段分析",
-   "selection_count": 48,
-   "selection_date": null,
+   "selection_count": 40,
+   "selection_date": "2026-12-07",
    "has_backtest": true,
    "backtest_stats": {
     "total_signals": 419,
@@ -283,9 +238,18 @@
     "universe_count": 280
    },
    "history_dates": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-11",
+    "2026-12-10",
+    "2026-12-09",
+    "2026-12-08",
+    "2026-12-07",
+    "2026-12-04",
+    "2026-12-03",
+    "2026-12-02",
+    "2026-12-01"
    ],
-   "history_total": 1
+   "history_total": 10
   },
   {
    "name": "weak_to_strong",
@@ -373,9 +337,18 @@
     "universe_count": 5207
    },
    "history_dates": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-11",
+    "2026-12-10",
+    "2026-12-09",
+    "2026-12-08",
+    "2026-12-07",
+    "2026-12-04",
+    "2026-12-03",
+    "2026-12-02",
+    "2026-12-01"
    ],
-   "history_total": 1
+   "history_total": 10
   },
   {
    "name": "offensive_intraday",
@@ -454,12 +427,21 @@
   {
    "name": "bottom_volume_board",
    "display": "底部爆量首板(埋伏)",
-   "selection_count": 42,
+   "selection_count": 41,
    "selection_date": null,
    "history_dates": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-11",
+    "2026-12-10",
+    "2026-12-09",
+    "2026-12-08",
+    "2026-12-07",
+    "2026-12-04",
+    "2026-12-03",
+    "2026-12-02",
+    "2026-12-01"
    ],
-   "history_total": 1,
+   "history_total": 10,
    "has_backtest": false
   }
  ]
