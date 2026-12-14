@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-14 17:37:37",
+ "generated_at": "2026-12-14 19:33:15",
  "data_date": "2026-12-14",
  "universe": "main_board",
  "strategies": [
   {
    "name": "momentum_12_1",
    "display": "12-1月动量",
-   "selection_count": 3160,
+   "selection_count": 3154,
    "selection_date": null,
    "has_backtest": true,
    "backtest_stats": {
@@ -27,7 +27,7 @@
   {
    "name": "momentum_12_1_weekly",
    "display": "12-1周动量",
-   "selection_count": 3187,
+   "selection_count": 3154,
    "selection_date": null,
    "has_backtest": true,
    "backtest_stats": {
@@ -48,7 +48,7 @@
   {
    "name": "fifty_two_week_high",
    "display": "52周新高",
-   "selection_count": 3164,
+   "selection_count": 3154,
    "selection_date": null,
    "has_backtest": true,
    "backtest_stats": {
@@ -197,7 +197,7 @@
   {
    "name": "market_regime_strategy",
    "display": "大盘阶段分析",
-   "selection_count": 49,
+   "selection_count": 48,
    "selection_date": null,
    "has_backtest": true,
    "backtest_stats": {
