@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15 00:45:00",
+ "generated_at": "2026-12-15 05:19:37",
  "data_date": "2026-12-14",
  "universe": "main_board",
  "strategies": [
@@ -122,7 +122,7 @@
   {
    "name": "railroad_strategy",
    "display": "较顺向火车轨",
-   "selection_count": 45,
+   "selection_count": 46,
    "selection_date": null,
    "has_backtest": true,
    "backtest_stats": {
@@ -152,8 +152,8 @@
   {
    "name": "market_regime_strategy",
    "display": "大盘阶段分析",
-   "selection_count": 40,
-   "selection_date": "2026-12-07",
+   "selection_count": 49,
+   "selection_date": null,
    "has_backtest": true,
    "backtest_stats": {
     "total_signals": 419,
@@ -427,7 +427,7 @@
   {
    "name": "bottom_volume_board",
    "display": "底部爆量首板(埋伏)",
-   "selection_count": 41,
+   "selection_count": 42,
    "selection_date": null,
    "history_dates": [
     "2026-12-14",
