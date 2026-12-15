@@ -1,0 +1,1 @@
+{"strategy":"offensive_intraday","version":"v3","scan_date":"2026-11-30","count":0,"themes":[],"kind":"selection","note":"连续 3 个完整交易日，至少 2 次独立脉冲，排除窗口涨停。2026-11-30 完整分钟覆盖 229 只。","source":"replay","stocks":[]}
