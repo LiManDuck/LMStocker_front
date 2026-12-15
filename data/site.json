@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15 14:51:53",
- "data_date": "2026-12-14",
+ "generated_at": "2026-12-15 16:24:12",
+ "data_date": "2026-12-15",
  "universe": "main_board",
  "strategies": [
   {
@@ -106,6 +106,7 @@
     "universe_count": 3086
    },
    "history_dates": [
+    "2026-12-15",
     "2026-12-14",
     "2026-12-11",
     "2026-12-10",
@@ -114,15 +115,14 @@
     "2026-12-07",
     "2026-12-04",
     "2026-12-03",
-    "2026-12-02",
-    "2026-12-01"
+    "2026-12-02"
    ],
-   "history_total": 10
+   "history_total": 11
   },
   {
    "name": "railroad_strategy",
    "display": "较顺向火车轨",
-   "selection_count": 46,
+   "selection_count": 54,
    "selection_date": null,
    "has_backtest": true,
    "backtest_stats": {
@@ -136,6 +136,7 @@
     "sharpe": null
    },
    "history_dates": [
+    "2026-12-15",
     "2026-12-14",
     "2026-12-11",
     "2026-12-10",
@@ -144,15 +145,14 @@
     "2026-12-07",
     "2026-12-04",
     "2026-12-03",
-    "2026-12-02",
-    "2026-12-01"
+    "2026-12-02"
    ],
-   "history_total": 10
+   "history_total": 11
   },
   {
    "name": "market_regime_strategy",
    "display": "大盘阶段分析",
-   "selection_count": 49,
+   "selection_count": 36,
    "selection_date": null,
    "has_backtest": true,
    "backtest_stats": {
@@ -238,6 +238,7 @@
     "universe_count": 280
    },
    "history_dates": [
+    "2026-12-15",
     "2026-12-14",
     "2026-12-11",
     "2026-12-10",
@@ -246,15 +247,14 @@
     "2026-12-07",
     "2026-12-04",
     "2026-12-03",
-    "2026-12-02",
-    "2026-12-01"
+    "2026-12-02"
    ],
-   "history_total": 10
+   "history_total": 11
   },
   {
    "name": "weak_to_strong",
    "display": "弱转强(竞价)",
-   "selection_count": 3,
+   "selection_count": 2,
    "selection_date": null,
    "has_backtest": true,
    "backtest_stats": {
@@ -337,6 +337,7 @@
     "universe_count": 5207
    },
    "history_dates": [
+    "2026-12-15",
     "2026-12-14",
     "2026-12-11",
     "2026-12-10",
@@ -345,10 +346,9 @@
     "2026-12-07",
     "2026-12-04",
     "2026-12-03",
-    "2026-12-02",
-    "2026-12-01"
+    "2026-12-02"
    ],
-   "history_total": 10
+   "history_total": 11
   },
   {
    "name": "offensive_intraday",
@@ -427,9 +427,10 @@
   {
    "name": "bottom_volume_board",
    "display": "底部爆量首板(埋伏)",
-   "selection_count": 42,
+   "selection_count": 44,
    "selection_date": null,
    "history_dates": [
+    "2026-12-15",
     "2026-12-14",
     "2026-12-11",
     "2026-12-10",
@@ -438,21 +439,21 @@
     "2026-12-07",
     "2026-12-04",
     "2026-12-03",
-    "2026-12-02",
-    "2026-12-01"
+    "2026-12-02"
    ],
-   "history_total": 10,
+   "history_total": 11,
    "has_backtest": false
   },
   {
    "name": "ref_turtle_trade",
    "display": "参考·海龟突破(Sequoia-X)",
-   "selection_count": 198,
+   "selection_count": 93,
    "selection_date": null,
    "history_dates": [
+    "2026-12-15",
     "2026-12-14"
    ],
-   "history_total": 1,
+   "history_total": 2,
    "has_backtest": true,
    "backtest_stats": {
     "total_signals": 85504,
@@ -468,12 +469,13 @@
   {
    "name": "ref_ma_volume",
    "display": "参考·均线放量(Sequoia-X)",
-   "selection_count": 76,
+   "selection_count": 19,
    "selection_date": null,
    "history_dates": [
+    "2026-12-15",
     "2026-12-14"
    ],
-   "history_total": 1,
+   "history_total": 2,
    "has_backtest": true,
    "backtest_stats": {
     "total_signals": 21377,
@@ -492,9 +494,10 @@
    "selection_count": 0,
    "selection_date": null,
    "history_dates": [
+    "2026-12-15",
     "2026-12-14"
    ],
-   "history_total": 1,
+   "history_total": 2,
    "has_backtest": true,
    "backtest_stats": {
     "total_signals": 3987,
@@ -510,12 +513,13 @@
   {
    "name": "ref_limit_up_shakeout",
    "display": "参考·涨停洗盘(Sequoia-X)",
-   "selection_count": 3,
+   "selection_count": 0,
    "selection_date": null,
    "history_dates": [
+    "2026-12-15",
     "2026-12-14"
    ],
-   "history_total": 1,
+   "history_total": 2,
    "has_backtest": true,
    "backtest_stats": {
     "total_signals": 1385,
@@ -534,9 +538,10 @@
    "selection_count": 0,
    "selection_date": null,
    "history_dates": [
+    "2026-12-15",
     "2026-12-14"
    ],
-   "history_total": 1,
+   "history_total": 2,
    "has_backtest": true,
    "backtest_stats": {
     "total_signals": 2374,
@@ -552,12 +557,13 @@
   {
    "name": "ref_rps_breakout",
    "display": "参考·RPS突破(Sequoia-X)",
-   "selection_count": 208,
+   "selection_count": 203,
    "selection_date": null,
    "history_dates": [
+    "2026-12-15",
     "2026-12-14"
    ],
-   "history_total": 1,
+   "history_total": 2,
    "has_backtest": true,
    "backtest_stats": {
     "total_signals": 82722,
@@ -573,12 +579,13 @@
   {
    "name": "ref_morning_star",
    "display": "参考·启明星(KHunter)",
-   "selection_count": 1,
+   "selection_count": 0,
    "selection_date": null,
    "history_dates": [
+    "2026-12-15",
     "2026-12-14"
    ],
-   "history_total": 1,
+   "history_total": 2,
    "has_backtest": true,
    "backtest_stats": {
     "total_signals": 1851,
@@ -594,12 +601,13 @@
   {
    "name": "ref_multi_party_cannon",
    "display": "参考·多方炮(KHunter)",
-   "selection_count": 0,
+   "selection_count": 3,
    "selection_date": null,
    "history_dates": [
+    "2026-12-15",
     "2026-12-14"
    ],
-   "history_total": 1,
+   "history_total": 2,
    "has_backtest": true,
    "backtest_stats": {
     "total_signals": 1274,
@@ -618,9 +626,10 @@
    "selection_count": 5,
    "selection_date": null,
    "history_dates": [
+    "2026-12-15",
     "2026-12-14"
    ],
-   "history_total": 1,
+   "history_total": 2,
    "has_backtest": true,
    "backtest_stats": {
     "total_signals": 6691,
@@ -636,12 +645,13 @@
   {
    "name": "ref_2560",
    "display": "参考·2560战法(KHunter)",
-   "selection_count": 5,
+   "selection_count": 6,
    "selection_date": null,
    "history_dates": [
+    "2026-12-15",
     "2026-12-14"
    ],
-   "history_total": 1,
+   "history_total": 2,
    "has_backtest": true,
    "backtest_stats": {
     "total_signals": 3988,
@@ -657,12 +667,13 @@
   {
    "name": "ref_multi_golden_cross",
    "display": "参考·多金叉共振(KHunter)",
-   "selection_count": 4,
+   "selection_count": 8,
    "selection_date": null,
    "history_dates": [
+    "2026-12-15",
     "2026-12-14"
    ],
-   "history_total": 1,
+   "history_total": 2,
    "has_backtest": true,
    "backtest_stats": {
     "total_signals": 6449,
@@ -678,12 +689,13 @@
   {
    "name": "ref_resistance_breakout",
    "display": "参考·阻力位突破(KHunter)",
-   "selection_count": 3,
+   "selection_count": 0,
    "selection_date": null,
    "history_dates": [
+    "2026-12-15",
     "2026-12-14"
    ],
-   "history_total": 1,
+   "history_total": 2,
    "has_backtest": true,
    "backtest_stats": {
     "total_signals": 1879,
@@ -699,12 +711,13 @@
   {
    "name": "ref_golden_triangle",
    "display": "参考·金三角(KHunter)",
-   "selection_count": 2,
+   "selection_count": 0,
    "selection_date": null,
    "history_dates": [
+    "2026-12-15",
     "2026-12-14"
    ],
-   "history_total": 1,
+   "history_total": 2,
    "has_backtest": true,
    "backtest_stats": {
     "total_signals": 2256,
@@ -723,9 +736,10 @@
    "selection_count": 0,
    "selection_date": null,
    "history_dates": [
+    "2026-12-15",
     "2026-12-14"
    ],
-   "history_total": 1,
+   "history_total": 2,
    "has_backtest": true,
    "backtest_stats": {
     "total_signals": 180,
@@ -744,9 +758,10 @@
    "selection_count": 0,
    "selection_date": null,
    "history_dates": [
+    "2026-12-15",
     "2026-12-14"
    ],
-   "history_total": 1,
+   "history_total": 2,
    "has_backtest": true,
    "backtest_stats": {
     "total_signals": 1037,
@@ -762,12 +777,13 @@
   {
    "name": "ref_oversold_rebound",
    "display": "参考·超跌反弹(KHunter)",
-   "selection_count": 5,
+   "selection_count": 0,
    "selection_date": null,
    "history_dates": [
+    "2026-12-15",
     "2026-12-14"
    ],
-   "history_total": 1,
+   "history_total": 2,
    "has_backtest": true,
    "backtest_stats": {
     "total_signals": 707,
@@ -783,12 +799,13 @@
   {
    "name": "ref_low_stabilize",
    "display": "参考·低位企稳(KHunter)",
-   "selection_count": 6,
+   "selection_count": 1,
    "selection_date": null,
    "history_dates": [
+    "2026-12-15",
     "2026-12-14"
    ],
-   "history_total": 1,
+   "history_total": 2,
    "has_backtest": true,
    "backtest_stats": {
     "total_signals": 4966,
@@ -804,12 +821,13 @@
   {
    "name": "ref_immortal_guidance",
    "display": "参考·仙人指路(KHunter)",
-   "selection_count": 1,
+   "selection_count": 2,
    "selection_date": null,
    "history_dates": [
+    "2026-12-15",
     "2026-12-14"
    ],
-   "history_total": 1,
+   "history_total": 2,
    "has_backtest": true,
    "backtest_stats": {
     "total_signals": 1732,
@@ -828,9 +846,10 @@
    "selection_count": 2,
    "selection_date": null,
    "history_dates": [
+    "2026-12-15",
     "2026-12-14"
    ],
-   "history_total": 1,
+   "history_total": 2,
    "has_backtest": true,
    "backtest_stats": {
     "total_signals": 1519,
