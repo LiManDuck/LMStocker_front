@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15 09:20:56",
+ "generated_at": "2026-12-15 14:51:53",
  "data_date": "2026-12-14",
  "universe": "main_board",
  "strategies": [
@@ -443,6 +443,405 @@
    ],
    "history_total": 10,
    "has_backtest": false
+  },
+  {
+   "name": "ref_turtle_trade",
+   "display": "参考·海龟突破(Sequoia-X)",
+   "selection_count": 198,
+   "selection_date": null,
+   "history_dates": [
+    "2026-12-14"
+   ],
+   "history_total": 1,
+   "has_backtest": true,
+   "backtest_stats": {
+    "total_signals": 85504,
+    "valid": 84908,
+    "win_rate": 41.0,
+    "avg_return_pct": -0.35,
+    "median_return_pct": -1.36,
+    "max_return_pct": 69.96,
+    "min_return_pct": -41.66,
+    "sharpe": -0.034
+   }
+  },
+  {
+   "name": "ref_ma_volume",
+   "display": "参考·均线放量(Sequoia-X)",
+   "selection_count": 76,
+   "selection_date": null,
+   "history_dates": [
+    "2026-12-14"
+   ],
+   "history_total": 1,
+   "has_backtest": true,
+   "backtest_stats": {
+    "total_signals": 21377,
+    "valid": 21089,
+    "win_rate": 45.0,
+    "avg_return_pct": 0.34,
+    "median_return_pct": -0.65,
+    "max_return_pct": 71.02,
+    "min_return_pct": -41.19,
+    "sharpe": 0.037
+   }
+  },
+  {
+   "name": "ref_high_tight_flag",
+   "display": "参考·高旗形整理(Sequoia-X)",
+   "selection_count": 0,
+   "selection_date": null,
+   "history_dates": [
+    "2026-12-14"
+   ],
+   "history_total": 1,
+   "has_backtest": true,
+   "backtest_stats": {
+    "total_signals": 3987,
+    "valid": 3987,
+    "win_rate": 41.7,
+    "avg_return_pct": -0.65,
+    "median_return_pct": -1.22,
+    "max_return_pct": 64.43,
+    "min_return_pct": -25.51,
+    "sharpe": -0.079
+   }
+  },
+  {
+   "name": "ref_limit_up_shakeout",
+   "display": "参考·涨停洗盘(Sequoia-X)",
+   "selection_count": 3,
+   "selection_date": null,
+   "history_dates": [
+    "2026-12-14"
+   ],
+   "history_total": 1,
+   "has_backtest": true,
+   "backtest_stats": {
+    "total_signals": 1385,
+    "valid": 1376,
+    "win_rate": 35.8,
+    "avg_return_pct": -1.74,
+    "median_return_pct": -2.89,
+    "max_return_pct": 61.36,
+    "min_return_pct": -38.16,
+    "sharpe": -0.147
+   }
+  },
+  {
+   "name": "ref_uptrend_limit_down",
+   "display": "参考·上升趋势跌停(Sequoia-X)",
+   "selection_count": 0,
+   "selection_date": null,
+   "history_dates": [
+    "2026-12-14"
+   ],
+   "history_total": 1,
+   "has_backtest": true,
+   "backtest_stats": {
+    "total_signals": 2374,
+    "valid": 2373,
+    "win_rate": 32.5,
+    "avg_return_pct": -3.62,
+    "median_return_pct": -3.95,
+    "max_return_pct": 62.92,
+    "min_return_pct": -40.35,
+    "sharpe": -0.321
+   }
+  },
+  {
+   "name": "ref_rps_breakout",
+   "display": "参考·RPS突破(Sequoia-X)",
+   "selection_count": 208,
+   "selection_date": null,
+   "history_dates": [
+    "2026-12-14"
+   ],
+   "history_total": 1,
+   "has_backtest": true,
+   "backtest_stats": {
+    "total_signals": 82722,
+    "valid": 81771,
+    "win_rate": 45.3,
+    "avg_return_pct": 0.23,
+    "median_return_pct": -0.79,
+    "max_return_pct": 68.24,
+    "min_return_pct": -41.66,
+    "sharpe": 0.021
+   }
+  },
+  {
+   "name": "ref_morning_star",
+   "display": "参考·启明星(KHunter)",
+   "selection_count": 1,
+   "selection_date": null,
+   "history_dates": [
+    "2026-12-14"
+   ],
+   "history_total": 1,
+   "has_backtest": true,
+   "backtest_stats": {
+    "total_signals": 1851,
+    "valid": 1790,
+    "win_rate": 48.1,
+    "avg_return_pct": 0.72,
+    "median_return_pct": -0.4,
+    "max_return_pct": 61.56,
+    "min_return_pct": -31.46,
+    "sharpe": 0.071
+   }
+  },
+  {
+   "name": "ref_multi_party_cannon",
+   "display": "参考·多方炮(KHunter)",
+   "selection_count": 0,
+   "selection_date": null,
+   "history_dates": [
+    "2026-12-14"
+   ],
+   "history_total": 1,
+   "has_backtest": true,
+   "backtest_stats": {
+    "total_signals": 1274,
+    "valid": 1266,
+    "win_rate": 38.9,
+    "avg_return_pct": -0.53,
+    "median_return_pct": -1.76,
+    "max_return_pct": 61.3,
+    "min_return_pct": -30.21,
+    "sharpe": -0.059
+   }
+  },
+  {
+   "name": "ref_new_stock_drawdown",
+   "display": "参考·次新腰斩(KHunter)",
+   "selection_count": 5,
+   "selection_date": null,
+   "history_dates": [
+    "2026-12-14"
+   ],
+   "history_total": 1,
+   "has_backtest": true,
+   "backtest_stats": {
+    "total_signals": 6691,
+    "valid": 6666,
+    "win_rate": 64.5,
+    "avg_return_pct": 6.63,
+    "median_return_pct": 3.56,
+    "max_return_pct": 63.56,
+    "min_return_pct": -41.04,
+    "sharpe": 0.48
+   }
+  },
+  {
+   "name": "ref_2560",
+   "display": "参考·2560战法(KHunter)",
+   "selection_count": 5,
+   "selection_date": null,
+   "history_dates": [
+    "2026-12-14"
+   ],
+   "history_total": 1,
+   "has_backtest": true,
+   "backtest_stats": {
+    "total_signals": 3988,
+    "valid": 3947,
+    "win_rate": 45.7,
+    "avg_return_pct": 0.8,
+    "median_return_pct": -0.71,
+    "max_return_pct": 66.16,
+    "min_return_pct": -32.83,
+    "sharpe": 0.075
+   }
+  },
+  {
+   "name": "ref_multi_golden_cross",
+   "display": "参考·多金叉共振(KHunter)",
+   "selection_count": 4,
+   "selection_date": null,
+   "history_dates": [
+    "2026-12-14"
+   ],
+   "history_total": 1,
+   "has_backtest": true,
+   "backtest_stats": {
+    "total_signals": 6449,
+    "valid": 6425,
+    "win_rate": 43.4,
+    "avg_return_pct": -0.03,
+    "median_return_pct": -0.79,
+    "max_return_pct": 62.05,
+    "min_return_pct": -33.4,
+    "sharpe": -0.003
+   }
+  },
+  {
+   "name": "ref_resistance_breakout",
+   "display": "参考·阻力位突破(KHunter)",
+   "selection_count": 3,
+   "selection_date": null,
+   "history_dates": [
+    "2026-12-14"
+   ],
+   "history_total": 1,
+   "has_backtest": true,
+   "backtest_stats": {
+    "total_signals": 1879,
+    "valid": 1870,
+    "win_rate": 39.1,
+    "avg_return_pct": 0.38,
+    "median_return_pct": -1.82,
+    "max_return_pct": 63.94,
+    "min_return_pct": -28.42,
+    "sharpe": 0.035
+   }
+  },
+  {
+   "name": "ref_golden_triangle",
+   "display": "参考·金三角(KHunter)",
+   "selection_count": 2,
+   "selection_date": null,
+   "history_dates": [
+    "2026-12-14"
+   ],
+   "history_total": 1,
+   "has_backtest": true,
+   "backtest_stats": {
+    "total_signals": 2256,
+    "valid": 2248,
+    "win_rate": 39.5,
+    "avg_return_pct": -0.36,
+    "median_return_pct": -1.53,
+    "max_return_pct": 62.0,
+    "min_return_pct": -38.89,
+    "sharpe": -0.034
+   }
+  },
+  {
+   "name": "ref_limit_up_pullback",
+   "display": "参考·涨停回马枪(KHunter)",
+   "selection_count": 0,
+   "selection_date": null,
+   "history_dates": [
+    "2026-12-14"
+   ],
+   "history_total": 1,
+   "has_backtest": true,
+   "backtest_stats": {
+    "total_signals": 180,
+    "valid": 179,
+    "win_rate": 38.6,
+    "avg_return_pct": -0.48,
+    "median_return_pct": -1.42,
+    "max_return_pct": 31.37,
+    "min_return_pct": -20.1,
+    "sharpe": -0.062
+   }
+  },
+  {
+   "name": "ref_main_uptrend_dip_buy",
+   "display": "参考·主升低吸(KHunter)",
+   "selection_count": 0,
+   "selection_date": null,
+   "history_dates": [
+    "2026-12-14"
+   ],
+   "history_total": 1,
+   "has_backtest": true,
+   "backtest_stats": {
+    "total_signals": 1037,
+    "valid": 1034,
+    "win_rate": 46.1,
+    "avg_return_pct": 0.3,
+    "median_return_pct": -0.72,
+    "max_return_pct": 60.99,
+    "min_return_pct": -32.39,
+    "sharpe": 0.032
+   }
+  },
+  {
+   "name": "ref_oversold_rebound",
+   "display": "参考·超跌反弹(KHunter)",
+   "selection_count": 5,
+   "selection_date": null,
+   "history_dates": [
+    "2026-12-14"
+   ],
+   "history_total": 1,
+   "has_backtest": true,
+   "backtest_stats": {
+    "total_signals": 707,
+    "valid": 697,
+    "win_rate": 52.9,
+    "avg_return_pct": 1.99,
+    "median_return_pct": 0.58,
+    "max_return_pct": 61.72,
+    "min_return_pct": -25.88,
+    "sharpe": 0.183
+   }
+  },
+  {
+   "name": "ref_low_stabilize",
+   "display": "参考·低位企稳(KHunter)",
+   "selection_count": 6,
+   "selection_date": null,
+   "history_dates": [
+    "2026-12-14"
+   ],
+   "history_total": 1,
+   "has_backtest": true,
+   "backtest_stats": {
+    "total_signals": 4966,
+    "valid": 4929,
+    "win_rate": 49.5,
+    "avg_return_pct": 0.99,
+    "median_return_pct": -0.1,
+    "max_return_pct": 63.85,
+    "min_return_pct": -30.02,
+    "sharpe": 0.119
+   }
+  },
+  {
+   "name": "ref_immortal_guidance",
+   "display": "参考·仙人指路(KHunter)",
+   "selection_count": 1,
+   "selection_date": null,
+   "history_dates": [
+    "2026-12-14"
+   ],
+   "history_total": 1,
+   "has_backtest": true,
+   "backtest_stats": {
+    "total_signals": 1732,
+    "valid": 1726,
+    "win_rate": 36.0,
+    "avg_return_pct": -1.67,
+    "median_return_pct": -3.9,
+    "max_return_pct": 61.33,
+    "min_return_pct": -32.23,
+    "sharpe": -0.117
+   }
+  },
+  {
+   "name": "ref_leader",
+   "display": "参考·龙头(KHunter·近似)",
+   "selection_count": 2,
+   "selection_date": null,
+   "history_dates": [
+    "2026-12-14"
+   ],
+   "history_total": 1,
+   "has_backtest": true,
+   "backtest_stats": {
+    "total_signals": 1519,
+    "valid": 1513,
+    "win_rate": 42.8,
+    "avg_return_pct": 0.93,
+    "median_return_pct": -2.53,
+    "max_return_pct": 69.72,
+    "min_return_pct": -28.11,
+    "sharpe": 0.058
+   }
   }
  ]
 }
