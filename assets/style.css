@@ -196,3 +196,17 @@ td code { font-family:ui-monospace,monospace; }
 .ladder { padding:12px 16px; }
 .chips + .chips { margin-top:8px; }
 .chip-caption { min-width:32px; align-self:center; font-size:12px; color:var(--muted); }
+
+.nav-folder { min-width:0; width:100%; }
+.nav-folder > summary { cursor:pointer; font-weight:600; padding:10px 12px; font-size:14px; }
+.nav-folder .nav-folder { padding-left:10px; box-sizing:border-box; }
+.nav-folder .nav-folder > summary { font-size:13px; opacity:.85; }
+.nav-folder .nav-item { padding-left:20px; font-size:13px; }
+#nav [hidden] { display:none !important; }
+
+@media (max-width:760px) {
+  #nav { align-items:flex-start; max-height:42vh; overflow:auto; }
+  #nav > .nav-folder { flex:0 0 auto; width:max-content; max-width:85vw; }
+  .nav-folder > summary { white-space:nowrap; }
+  .nav-folder .nav-item { display:flex; }
+}
