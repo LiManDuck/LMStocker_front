@@ -20,7 +20,7 @@ npx wrangler deploy
 
 ## 正式站复盘
 
-[策略对照](https://tocker-front.limanduck.workers.dev/#/lab) 默认显示八项主策略。参考树按 Sequoia-X、KHunter 和 Astra 折叠，仅展示手工归档和冻结研究。可查看榜首、前三、评分各档胜率与区间。主版本和研究候选独立展示。
+[策略对照](https://tocker-front.limanduck.workers.dev/#/lab) 显示九项主策略。进攻型分时按小流通盘展示三日触板、封板和可卖结果，止跌后进攻区分近期指数和历史 ETF 代理。选股标明实际版本，回测支持逐版展开参数。参考树按 Sequoia-X、KHunter 和 Astra 折叠，仅展示手工归档和冻结研究。可查看榜首、前三、评分各档胜率与区间。主版本和研究候选独立展示。
 
 源模板在相邻分析仓的 `front/templates/`。仅修改本仓生成文件会在下次构建时丢失。图表许可证见 `assets/vendor/`。
 
