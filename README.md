@@ -8,7 +8,7 @@
 
 ```bash
 cd /Users/a1-6/code/LMStocker_front
-npx wrangler deploy
+npx --prefer-offline wrangler@4.173.1 deploy
 ```
 
 - 首次运行会提示 `wrangler login`，用浏览器授权你的 Cloudflare 账号；
@@ -16,7 +16,7 @@ npx wrangler deploy
 - 部署成功后访问 `https://<name>.<子域>.workers.dev`（当前实际地址：<https://tocker-front.limanduck.workers.dev>）。
 
 > 说明：之前尝试过 Cloudflare Workers「Git 自动构建」，但多次构建拉取到旧 commit，导致页面不更新。
-> 故当前以「本地 `npx wrangler deploy`」为准；等策略稳定后，再在数据机上重新生成 + 本地部署。
+> 故当前以「本地 `npx --prefer-offline wrangler@4.173.1 deploy`」为准；等策略稳定后，再在数据机上重新生成 + 本地部署。
 
 ## 正式站复盘
 
@@ -41,3 +41,9 @@ python -m front.study rank-p5-20261216 --price-run main-r2-20261215 --out ../LMS
 ```
 
 切换研究批次及数据准备步骤见分析仓 `docs/spec/scripts.md`。本地验证与提交不会自动部署。
+
+## 轮动、分期回测与信号图
+
+[大盘轮动](https://tocker-front.limanduck.workers.dev/#/market) 支持行业、概念、日度、月度与名次变化。[各策略回测](https://tocker-front.limanduck.workers.dev/#/lab) 进入各版本按期明细，点股票查看策略信号图。历史选股保留原始记录与独立回放，后续走势按信号收盘观察。回测使用次日开盘，两者收益口径不同。
+
+`assets/review.js` 管理轮动、回放和分期表，`assets/patterns.js` 管理各策略的形态窗口和分钟事件。日更只刷新已归档参考信号的价格。请保留 `data/*/replay.bin`、`data/minute_paths/` 及研究分片。冻结价格文件按六位代码单独加载，切换新版时请刷新旧页面。
