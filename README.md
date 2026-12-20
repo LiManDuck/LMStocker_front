@@ -20,7 +20,7 @@ npx --prefer-offline wrangler@4.173.1 deploy
 
 ## 正式站复盘
 
-[策略对照](https://tocker-front.limanduck.workers.dev/#/lab) 显示九项主策略。进攻型分时按小流通盘展示三日触板、封板和可卖结果，止跌后进攻区分近期指数和历史 ETF 代理。选股标明实际版本，回测支持逐版展开参数。参考树按 Sequoia-X、KHunter 和 Astra 折叠，仅展示手工归档和冻结研究。可查看榜首、前三、评分各档胜率与区间。主版本和研究候选独立展示。
+[策略对照](https://tocker-front.limanduck.workers.dev/#/lab) 显示九个主策略入口，两个 Tiger 变体归在同一分类。进攻型分时按小流通盘展示三日触板、封板和可卖结果，止跌后进攻区分近期指数和历史 ETF 代理。选股标明实际版本，回测支持逐版展开参数。参考树按 Sequoia-X、KHunter 和 Astra 折叠，仅展示手工归档和冻结研究。可查看榜首、前三、评分各档胜率与区间。主版本和研究候选独立展示。
 
 源模板在相邻分析仓的 `front/templates/`。仅修改本仓生成文件会在下次构建时丢失。图表许可证见 `assets/vendor/`。
 
@@ -47,3 +47,9 @@ python -m front.study rank-p5-20261216 --price-run main-r2-20261215 --out ../LMS
 [大盘轮动](https://tocker-front.limanduck.workers.dev/#/market) 支持行业、概念、日度、月度与名次变化。[各策略回测](https://tocker-front.limanduck.workers.dev/#/lab) 进入各版本按期明细，点股票查看策略信号图。历史选股保留原始记录与独立回放，后续走势按信号收盘观察。回测使用次日开盘，两者收益口径不同。
 
 `assets/review.js` 管理轮动、回放和分期表，`assets/patterns.js` 管理各策略的形态窗口和分钟事件。日更只刷新已归档参考信号的价格。请保留 `data/*/replay.bin`、`data/minute_paths/` 及研究分片。冻结价格文件按六位代码单独加载，切换新版时请刷新旧页面。
+
+## Tiger 策略
+
+[总回测](https://tocker-front.limanduck.workers.dev/#/tiger) 包含九阳吸筹 J1 和峨眉山突破 E1。按信号日所属年份筛选，名次按当日原始得分保留。当日同股重叠只在合计里去重，优先 J1。胜率分母只使用可入场且满一个自然月的连续行情，目标为首板涨停收盘价的两倍。
+
+两个旧路径分别继续服务九阳和峨眉山的历史选股，旧固定期回测可从“旧版研究”进入。保留 `data/studies/tiger-20261220/` 中的汇总、全量逐笔和冻结价格。模板和发布命令见相邻分析仓 `docs/spec/scripts.md`。
