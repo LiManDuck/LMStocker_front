@@ -20,7 +20,7 @@ npx --prefer-offline wrangler@4.173.1 deploy
 
 ## 正式站复盘
 
-[策略对照](https://tocker-front.limanduck.workers.dev/#/lab) 显示十个主策略入口，两个 Tiger 变体归在同一分类。进攻型分时按小流通盘展示三日触板、封板和可卖结果，止跌后进攻区分近期指数和历史 ETF 代理。选股标明实际版本，回测支持逐版展开参数。参考树按 Sequoia-X、KHunter 和 Astra 折叠，仅展示手工归档和冻结研究。可查看榜首、前三、评分各档胜率与区间。主版本和研究候选独立展示。
+[策略对照](https://tocker-front.limanduck.workers.dev/#/lab) 显示十个主策略入口，两个 Tiger 变体归在同一分类。[进攻型分时](https://tocker-front.limanduck.workers.dev/#/offensive_intraday)按 W1 当天和 W3 三日分榜，展开查看有效波、分钟量、回撤和拒绝原因。回测按小流通盘展示三日触板、封板和可卖结果，止跌后进攻区分近期指数和历史 ETF 代理。选股标明实际版本，回测支持逐版展开参数。参考树按 Sequoia-X、KHunter 和 Astra 折叠，仅展示手工归档和冻结研究。可查看榜首、前三、评分各档胜率与区间。主版本和研究候选独立展示。
 
 源模板在相邻分析仓的 `front/templates/`。仅修改本仓生成文件会在下次构建时丢失。图表许可证见 `assets/vendor/`。
 
