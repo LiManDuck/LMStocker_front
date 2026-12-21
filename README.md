@@ -54,8 +54,10 @@ python -m front.study rank-p5-20261216 --price-run main-r2-20261215 --out ../LMS
 
 ## 看盘与跟踪
 
-[短线看盘](https://tocker-front.limanduck.workers.dev/#/sentiment) 汇总每天涨停、月度概念与历史妖股。[日线主升浪](https://tocker-front.limanduck.workers.dev/#/trend) 汇总量化火车轨。底部放量异动与爆量首板在同一组。进攻分时按当天、近三日分别排名，允许筛前五日、十日封板。由相邻分析仓的 `python -m script.daily.refresh_tracking` 更新近一个月的后续走势。数据说明见分析仓 `docs/spec/panorama.md`。
+[短线看盘](https://tocker-front.limanduck.workers.dev/#/sentiment) 汇总每天涨停、月度概念与历史妖股。[日线主升浪](https://tocker-front.limanduck.workers.dev/#/trend) 汇总量化火车轨。底部放量异动与爆量首板在同一组。进攻分时按当天、近三日分别排名，允许筛前五日、十日封板。由相邻分析仓的 `python -m scripts.daily.refresh_tracking` 更新近一个月的后续走势。数据说明见分析仓 `docs/spec/panorama.md`。
 
 [超买超卖](https://tocker-front.limanduck.workers.dev/#/rsi) 在大盘下方单列，按行业和概念指数分别计算。涨停、月度曲线、历史选股和大盘板块排行默认按项目上位概念聚合，可切换细分概念和行业。搜“特高压”可查“电力电网”的命中股票。题材归类在分析仓 `config/concepts.json` 维护。
 
 [三态条件强度](https://tocker-front.limanduck.workers.dev/#/conditional_strength) 日更使用 V1。选股列和 K 线展示 60 / 120 日箱宽、日振幅中位数和强涨次数。回测支持切换严格版 C1、活跃版 V1 及原 R2a。日更活跃标准与研究收益优先的选择分开。
+
+[每日热门概念](https://tocker-front.limanduck.workers.dev/#/market) 按同花顺概念资金流表的涨幅排列，列出有快照的交易日、采集日期差异和可比指数核对结果。个股题材来自东财，主板上位概念依照项目字典合并。详见分析仓 `docs/reviews/2026-12-21/concepts.md`。
